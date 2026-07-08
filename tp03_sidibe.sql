@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Hôte : 127.0.0.1
--- Généré le : mer. 08 juil. 2026 à 16:08
+-- Généré le : mer. 08 juil. 2026 à 16:51
 -- Version du serveur : 10.4.32-MariaDB
 -- Version de PHP : 8.2.12
 
@@ -70,14 +70,7 @@ CREATE TABLE `bon` (
 --
 
 INSERT INTO `bon` (`ID`, `numero`, `date_cmde`, `delai`, `ID_FOU`) VALUES
-(12, 'A01', '2026-07-07 22:00:00', '0000-00-00', 1),
-(13, 'A01', '2026-07-07 22:00:00', '0000-00-00', 1),
-(14, 'A01', '2026-07-07 22:00:00', '0000-00-00', 1),
-(15, 'A02', '2026-08-06 22:00:00', '0000-00-00', 1),
-(16, 'A02', '2026-08-06 22:00:00', '0000-00-00', 1),
-(17, 'A02', '2026-08-06 22:00:00', '0000-00-00', 1),
-(18, 'A02', '2026-08-06 22:00:00', '0000-00-00', 1),
-(19, 'A03', '2026-08-06 22:00:00', '0000-00-00', 1);
+(1, '1', '2026-07-08 14:41:37', '0000-00-00', 1);
 
 -- --------------------------------------------------------
 
@@ -91,6 +84,15 @@ CREATE TABLE `compo` (
   `id_art` int(6) NOT NULL,
   `id_bon` int(6) NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+--
+-- Déchargement des données de la table `compo`
+--
+
+INSERT INTO `compo` (`ID`, `qte`, `id_art`, `id_bon`) VALUES
+(4, 3, 2, 1),
+(5, 4, 6, 1),
+(6, 1, 8, 1);
 
 -- --------------------------------------------------------
 
@@ -164,7 +166,7 @@ ALTER TABLE `bon`
 -- AUTO_INCREMENT pour la table `compo`
 --
 ALTER TABLE `compo`
-  MODIFY `ID` int(6) NOT NULL AUTO_INCREMENT;
+  MODIFY `ID` int(6) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=7;
 
 --
 -- AUTO_INCREMENT pour la table `fournisseur`
