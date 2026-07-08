@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Hôte : 127.0.0.1
--- Généré le : mer. 08 juil. 2026 à 15:51
+-- Généré le : mer. 08 juil. 2026 à 16:08
 -- Version du serveur : 10.4.32-MariaDB
 -- Version de PHP : 8.2.12
 
@@ -29,9 +29,9 @@ SET time_zone = "+00:00";
 
 CREATE TABLE `article` (
   `ID` int(6) NOT NULL,
-  `REF` int(6) NOT NULL,
+  `REF` varchar(6) NOT NULL,
   `DESIGNATION` varchar(30) NOT NULL,
-  `PRIX` decimal(7,0) NOT NULL,
+  `PRIX` decimal(10,2) NOT NULL,
   `ID_FOU` int(6) NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_general_ci;
 
@@ -40,16 +40,16 @@ CREATE TABLE `article` (
 --
 
 INSERT INTO `article` (`ID`, `REF`, `DESIGNATION`, `PRIX`, `ID_FOU`) VALUES
-(2, 0, 'Perceuse P1', 75, 1),
-(3, 0, 'Boulon laiton 4 x 40 mm (sache', 2, 2),
-(4, 0, 'Boulon laiton 5 x 40 mm (sache', 4, 2),
-(5, 0, 'Boulon laiton 5 x 40 mm (sache', 4, 3),
-(6, 0, 'Meuleuse 125mm', 38, 1),
-(7, 0, 'Boulon acier zingué 4 x 40mm (', 2, 3),
-(8, 0, 'Perceuse à colonne', 185, 1),
-(9, 0, 'Coffret mêches à bois', 12, 3),
-(10, 0, 'Coffret mêches plates', 6, 2),
-(11, 0, 'Fraises d’encastrement', 8, 2);
+(2, 'A01', 'Perceuse P1', 74.99, 1),
+(3, 'F01', 'Boulon laiton 4 x 40 mm (sache', 2.25, 2),
+(4, 'F02', 'Boulon laiton 5 x 40 mm (sache', 4.45, 2),
+(5, 'D01', 'Boulon laiton 5 x 40 mm (sache', 4.40, 3),
+(6, 'A02', 'Meuleuse 125mm', 37.85, 1),
+(7, 'D03', 'Boulon acier zingué 4 x 40mm (', 1.80, 3),
+(8, 'A03', 'Perceuse à colonne', 185.25, 1),
+(9, 'D04', 'Coffret mêches à bois', 12.25, 3),
+(10, 'F03', 'Coffret mêches plates', 6.25, 2),
+(11, 'F04', 'Fraises d’encastrement', 8.14, 2);
 
 -- --------------------------------------------------------
 
