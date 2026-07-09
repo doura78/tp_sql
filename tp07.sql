@@ -1,0 +1,9 @@
+a) DELETE FROM compo
+WHERE ID_BON IN (
+    SELECT ID_BON
+    FROM bon
+    WHERE date_cmde BETWEEN '2019-04-01' AND '2019-04-30'
+)
+
+b) DELETE FROM bon
+ WHERE date_cmde BETWEEN '2019-04-01' AND '2019-04-30'
